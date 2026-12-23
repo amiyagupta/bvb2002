@@ -1,46 +1,191 @@
-<html>
+<!doctype html>
+<html lang="en">
     <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="theme-color" content="#182926">
         <title>BVB Baroda Class of 2002 25th Reunion</title>
+        <meta name="description" content="Friday, 15 January 2027, from 5 pm at Presidency Club, Vadodara. Agenda, travel, and accommodation details.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://bvb2002.info/">
+        <meta property="og:title" content="BVB Baroda Class of 2002 25th Reunion">
+        <meta property="og:description" content="Friday, 15 January 2027, from 5 pm at Presidency Club, Vadodara. Agenda, travel, and accommodation details.">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&amp;display=swap">
         <style>
             :root {
                 --forest: #182926;
                 --ivory: #f0f1ee;
                 --gold: #d0bd86;
+                --rule: #4f5343;
+                background-color: var(--forest);
                 color-scheme: dark;
             }
 
             body {
-                background-color: var(--forest);
                 color: var(--ivory);
+                font-family: "Lato", sans-serif;
+                line-height: 1.55;
+                overflow-wrap: anywhere;
+                max-width: 44rem;
+                margin: 0 auto;
+                padding: clamp(1.5rem, 5vw, 3rem) 1.25rem;
+            }
+
+            header {
+                padding-bottom: 1.5rem;
+            }
+
+            header a {
+                display: inline-flex;
+                align-items: center;
+                min-height: 2.75rem;
+            }
+
+            .section-links {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 0.5rem;
+                padding-top: 0.5rem;
+            }
+
+            .section-links a {
+                border: 1px solid var(--rule);
+                border-radius: 0.25rem;
+                padding: 0 0.75rem;
+            }
+
+            h1 {
+                font-size: clamp(2.25rem, 6vw, 3.5rem);
+                line-height: 1.1;
+                margin: 0.25rem 0 0.75rem;
+            }
+
+            h2 {
+                font-size: 1.375rem;
+                line-height: 1.2;
+                margin: 0 0 0.75rem;
+            }
+
+            p,
+            ul {
+                margin: 0 0 0.5rem;
+            }
+
+            ul {
+                padding-inline-start: 1.25rem;
             }
 
             h2,
-            a {
+            a,
+            .class-year {
                 color: var(--gold);
+            }
+
+            .class-year,
+            dt {
+                font-weight: 700;
+            }
+
+            main section {
+                border-top: 1px solid var(--rule);
+                padding: 1.25rem 0;
+                scroll-margin-top: 1rem;
+            }
+
+            header > :last-child,
+            section > :last-child,
+            dl,
+            dd {
+                margin: 0;
+            }
+
+            .agenda-day + .agenda-day {
+                margin-top: 0.75rem;
             }
 
             a:focus-visible {
                 outline: 2px solid var(--gold);
                 outline-offset: 3px;
             }
+
+            @media (min-width: 40rem) {
+                .agenda-day {
+                    display: grid;
+                    grid-template-columns: 11rem 1fr;
+                    column-gap: 1rem;
+                }
+
+                .agenda-day dd {
+                    grid-column: 2;
+                }
+            }
         </style>
     </head>
     <body>
-        <h1>Welcome to the BVB Baroda Class of 2002 25th Reunion</h1>
+        <header>
+            <p class="class-year">Bhavan's Baroda Class of 2002</p>
+            <h1>25th Reunion</h1>
+            <p><time datetime="2027-01-15T17:00">Friday, 15 January 2027, from 5 pm</time></p>
+            <p><a href="https://www.presidencyclubs.com/">Presidency Club, Vadodara</a></p>
+            <nav class="section-links" aria-label="On this page">
+                <a href="#agenda">Agenda</a>
+                <a href="#travel">Travel</a>
+                <a href="#accommodation">Stay</a>
+                <a href="#dress-code">Dress code</a>
+                <a href="#what-to-bring">What to bring</a>
+            </nav>
+        </header>
         <main>
-            <p>Date: January 15 2027</p>
-            <p>Venue: <a href="https://www.presidencyclubs.com/">Presidency Club</a> (about 30 minutes from central Vadodara)</p>
-            <p>Time: 5 PM onwards</p>
-            <p>Agenda: To be announced</p>
+            <section id="agenda">
+                <h2>Agenda</h2>
+                <dl>
+                    <div class="agenda-day">
+                        <dt><time datetime="2027-01-14">Thursday, 14 January</time></dt>
+                        <dd>Optional get-together dinner for early arrivals at a restaurant in central Vadodara (to be confirmed).</dd>
+                        <dd>Not included in the registration fee.</dd>
+                    </div>
+                    <div class="agenda-day">
+                        <dt><time datetime="2027-01-15">Friday, 15 January</time></dt>
+                        <dd>Afternoon: Check in to accommodation</dd>
+                        <dd><time datetime="2027-01-15T17:00">5 pm</time>: Main reunion begins</dd>
+                    </div>
+                    <div class="agenda-day">
+                        <dt><time datetime="2027-01-16">Saturday, 16 January</time></dt>
+                        <dd>Morning: Check out; possible school visit</dd>
+                    </div>
+                </dl>
+            </section>
 
-            <h2>What to bring</h2>
-            <ul>
-                <li>Old photos (a scanning station will be available)</li>
-                <li>Physical memorabilia such as medals, trophies, tie pins, marksheets, circulars, and Bhavanite magazines</li>
-            </ul>
+            <section id="travel">
+                <h2>Getting there</h2>
+                <p>Presidency Club is about 30 minutes from central Vadodara. We recommend taking an Uber there. Taxis will be arranged for the return trip to Baroda.</p>
+            </section>
 
-            <h2>Overnight stay</h2>
-            <p>Overnight accommodation is provided on a double-sharing basis. Single rooms are available on request at an additional cost.</p>
+            <section id="accommodation">
+                <h2>Accommodation</h2>
+                <p>Overnight rooms are shared by two people. Single rooms are available on request at an extra cost.</p>
+                <p><strong>No accommodation is available for family members at the main reunion.</strong> Contact the organising committee for family accommodation recommendations.</p>
+            </section>
+
+            <section id="dress-code">
+                <h2>Dress code</h2>
+                <ul>
+                    <li>Men: White shirts</li>
+                    <li>Women: To be announced</li>
+                </ul>
+                <p>Bhavan's ties will be provided.</p>
+            </section>
+
+            <section id="what-to-bring">
+                <h2>What to bring</h2>
+                <ul>
+                    <li>A change of clothes for the morning of 16 January.</li>
+                    <li>Old photos. A scanning station will be available.</li>
+                    <li>School memorabilia, such as medals, trophies, tie pins, marksheets, circulars, and Bhavanite magazines.</li>
+                </ul>
+            </section>
         </main>
-    </body>    
+    </body>
 </html>
