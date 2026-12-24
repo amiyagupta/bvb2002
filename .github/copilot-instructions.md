@@ -16,4 +16,5 @@ Use this format, with the `datetime` attribute including the `+05:30` offset:
 
 - Use "Vadodara" for the city. Keep "Baroda" only in the school name ("Bhavan's Baroda", "BVB Baroda").
 - Keep wording plain and short. Avoid promotional or filler phrasing.
+- Agenda entries and list items are short phrases with no trailing full stop. Paragraphs are full sentences ending with a full stop.
 - The page must stay mobile-friendly: no horizontal scrolling at 320 px wide, and tap targets at least 44 px.
